@@ -1,0 +1,43 @@
+Subject: CASCaRA and the RTX ontology approach
+
+Hi Cecilia,
+
+Thank you for reaching out. Here is my view on how CASCaRA fits with the way we build ontologies at RTX.
+
+1. What we follow at RTX
+
+Our ontologies in Ontology Hub follow the international standard for top-level ontologies, ISO/IEC 21838. Part 2 of that standard is Basic Formal Ontology (BFO).
+On top of BFO we use the Industrial Ontologies Foundry (IOF) ontologies. IOF is hosted by OAGi, and its ontologies are public.
+In this approach, every class has a clear place in a small set of top categories: material things, information, processes, qualities, and time. A class stands for the real thing. The record or document about the thing is a separate class.
+
+2. The reified relations in CASCaRA
+
+CASCaRA makes every relation a class with a source and a target. We write relations as direct links.
+They have a difference in style, and I think, it can be handled with mapping rules.
+
+3. The more important difference
+
+CASCaRA does not use a top-level ontology in the sense of ISO/IEC 21838. Its top level is Entity, Relationship and Activity. It does not separate material things, information, processes and time.
+Most CASCaRA classes describe engineering records. For example, the definitions say "Represents a system component". A few classes describe the real thing. The model does not mark which is which.
+CASCaRA checks that data is complete (with SHACL shapes). It does not have logical rules such as "a process cannot be a material thing". Our ontologies have these rules, so a reasoner can find errors.
+None of this is a fault in CASCaRA. It is built to exchange engineering data. Our ontologies are built to give one shared meaning to data across RTX. The purposes are different.
+
+4. Is it compatible?
+
+Yes, through mapping. CASCaRA can be the exchange format, and our ISO/IEC 21838-based ontologies stay the reference inside RTX.
+The mapping needs care. For each CASCaRA class we must decide: is it the real thing, or the information about the thing? Then we link it to the right class on our side.
+A simple class to class list will not be enough. 
+
+5. Something public to test
+
+I suggest IOF Core and the IOF domain ontologies. They are public, and they are built on ISO/IEC 21838-2 (BFO). Our internal modules follow them, so if CASCaRA maps well to IOF, it will map well to our ontologies.
+We cannot use an internal RTX module for a public test until it is cleared for release.
+
+6. Suggested RTX position
+
+Support CASCaRA as an exchange standard.
+Keep ISO/IEC 21838 (BFO) and IOF as our internal standard.
+Ask that CASCaRA publish a full alignment to ISO/IEC 21838-2 together with the standard. We could help with this.
+
+Best regards,
+[Your name]
