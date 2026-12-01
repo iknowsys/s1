@@ -1,0 +1,24 @@
+Subject: Ontology-driven data discovery: presentation, architecture and recording
+
+Hi,
+
+Alberto suggested I share our current data discovery work with you, since it may be relevant to what you are doing. This is work done with RTX data governance (Prabudh Mayani and team) and PW data governance (Taylor Sonto and team), for the ASOT initiative under Connected Products. I presented it to the Semantic Technologies Community of Practice on November 19, and I am sharing the presentation, the architecture diagram and the video recording.
+
+What we built
+We build an ontology and a mapping from existing data sources, then let people ask in plain language what a column means, where the data lives, who owns it and where it came from. It works from metadata only; no data rows are read.
+
+How it is put together (see the attached diagram)
+- Scan. Data sources are scanned through EDC and Axon. The work is closely integrated with both through their APIs.
+- Two graphs, both governed. The ontology graph says what things are, built on BFO and the RTX Enterprise Ontology. The mapping graph says which column carries each concept, in which system and table, with its owner and lineage.
+- Standard format. The ontologies and the mapping are stored as RDF using W3C standards, so they can be shared across the ontology tools, EDC and Axon.
+- One build pipeline. The ontology and mapping are built together, pass a quality gate, and go to review.
+- Crowdsourced review. Data owners, stewards, SMEs and analysts validate definitions and leave feedback, and only approved content is published. Approved terms go back to the glossary.
+- Checkout stays where it is. Once someone finds the data they need, they request it through the Axon Data Marketplace.
+
+Could we set up a 30-minute call in the next week or two? I'd like to take you through the architecture and hear about your product ontology work. I'm free [two or three time slots], or send me a time that suits you.
+
+Attachments: presentation, architecture diagram
+Recording: [link]
+
+Thanks,
+Shatad
